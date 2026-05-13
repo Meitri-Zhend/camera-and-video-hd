@@ -1,6 +1,6 @@
 {
-  "name": "Vision Core: Cinematic Hub",
-  "description": "A high-performance cinematic vision suite featuring HD video recording, professional snapshots, and real-time neural telemetry.",
-  "requestFramePermissions": ["camera", "microphone"],
+  "name": "Visi Inti: Hub Sinematik",
+  "description": "Rangkaian visi sinematik berperforma tinggi yang menampilkan perekaman video HD, foto profesional, dan telemetri neural waktu nyata.",
+  "requestFramePermissions": ["camera", "microphone", "display-capture"],
   "majorCapabilities": []
 }
